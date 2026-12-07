@@ -1,0 +1,6 @@
+{
+  "offer_letter_acme": ["service_bond", "doc_retention", "discretionary_pay", "non_compete", "unpaid_overtime", "unilateral_termination", "long_notice"],
+  "rental_agreement_verma": ["auto_renew", "rent_hike", "deposit_forfeit", "long_lock_in", "unilateral_termination", "short_vacate", "landlord_entry", "tenant_repairs"],
+  "freelance_agreement_brightpixel": ["unlimited_revisions", "slow_payment", "pay_on_approval", "exclusivity", "ip_broad", "terminate_no_pay", "unilateral_termination", "broad_indemnity", "unlimited_liability"],
+  "fair_offer_northwind": []
+}
