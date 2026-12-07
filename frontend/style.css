@@ -8,6 +8,7 @@
   --read:"Literata",Georgia,"Times New Roman",serif;
 }
 *{box-sizing:border-box}
+[hidden]{display:none!important}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--ground);color:var(--ink);font:400 16px/1.55 var(--ui);-webkit-font-smoothing:antialiased}
 a{color:var(--petrol)}

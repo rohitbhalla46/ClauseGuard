@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Schibsted+Grotesk:wght@400;500;600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=2.5">
+<link rel="stylesheet" href="style.css?v=2.6">
 </head>
 <body>
 <header class="top">
@@ -26,7 +26,6 @@
   <nav aria-label="Main">
     <a href="#/" data-nav="home">Review a contract</a>
     <a href="#/deadlines" data-nav="deadlines">Deadlines</a>
-    <button id="installAppBtn" class="btn small" type="button" hidden style="padding:7px 12px;font-size:14px;">Install App</button>
   </nav>
 </header>
 <main id="view" tabindex="-1"></main>
@@ -39,26 +38,6 @@
       navigator.serviceWorker.register('/sw.js').catch(() => {});
     });
   }
-  let deferredInstallPrompt = null;
-  const installBtn = document.getElementById('installAppBtn');
-  window.addEventListener('beforeinstallprompt', (e) => {
-    e.preventDefault();
-    deferredInstallPrompt = e;
-    if (installBtn) installBtn.hidden = false;
-  });
-  if (installBtn) {
-    installBtn.addEventListener('click', async () => {
-      if (!deferredInstallPrompt) return;
-      deferredInstallPrompt.prompt();
-      await deferredInstallPrompt.userChoice;
-      deferredInstallPrompt = null;
-      installBtn.hidden = true;
-    });
-  }
-  window.addEventListener('appinstalled', () => {
-    deferredInstallPrompt = null;
-    if (installBtn) installBtn.hidden = true;
-  });
 </script>
 </body>
 </html>

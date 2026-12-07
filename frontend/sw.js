@@ -1,8 +1,8 @@
-const CACHE_NAME = 'clauseguard-pwa-v2.5';
+const CACHE_NAME = 'clauseguard-pwa-v2.6';
 const APP_SHELL = [
   '/',
   '/index.html',
-  '/style.css?v=2.5',
+  '/style.css?v=2.6',
   '/app.js?v=2.5',
   '/manifest.json',
   '/icons/icon-192.png',
